@@ -11,15 +11,15 @@
 
 body {
    font-family: Arial, sans-serif;
-    background-color: #FFF3D6;
-    color: #3D405B;
+    background-color: #18231F;
+    color: #F4EFE6;
     margin: 0;
     padding: 0 20px 40px 20px;
 }
 
 /* the menu at the top of every page */
 nav {
-    background-color: #E76F51;
+    background-color: #294438;
     padding: 14px;
     text-align: center;
 }
