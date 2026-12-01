@@ -100,11 +100,12 @@ footer {
 /* FAQ */
 .blk-faq { max-width: 600px; margin: 30px auto; }
 .blk-faq details {
-    border: 2px solid #dddddd;
+    border: 2px solid #829783;
     border-radius: 10px;
     padding: 12px 16px;
     margin-bottom: 10px;
-    background-color: white;
+    background-color: #294438;
+    color: #F4EFE6;
 }
 .blk-faq summary { font-weight: bold; cursor: pointer; }
 .blk-faq p { margin: 10px 0 0 0; }
