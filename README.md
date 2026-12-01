@@ -1,15 +1,11 @@
-# BMIS 235 · HTML-3 · Links + CSS: Your Own Site
+# HTML-4: The Dog House
+**By:** YOUR NAME Ashton O'Neal
+**Live site:** https://aoneal715.github.io/bmis235-html-4/index.html
 
-**Name:** Ashton O'Neal
-**GU username:** aoneal
+## My path
+Path 1 · By hand, and why I picked it. I picked path 1 because I wanted to add to my dog website, I felt like their could have been a lot more added to it which is what I did for this assignment. 
 
-My live page: https://aoneal715.github.io/bmis235-html-4/
-
-Instructions: https://gu-27.github.io/html-module/html-3.html
-
-## What's in this folder
-
-- `index.html` — your home page (keep this name)
-- `page1.html`, `page2.html`, `page3.html` — rename these to your own page names
-- `styles.css` — your brand: one file that styles every page linked to it
-- `img/` — your menu images (replace these with the ones you make in Excel)
+## By hand vs by AI
+**I made:** I expanded the 4 pages with 3 different blocks. For the home page I added the banner, for Penelope's page I added a photo gallery, and for Stella's page I added questions and answers. 
+**AI made:** nothing
+**I checked it by:** I checked it by opening the live link multiple times and clicking each page multiple times as well. 
