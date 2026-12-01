@@ -91,6 +91,7 @@ footer {
 .blk-gallery figure { margin: 0; }
 .blk-gallery img {
     width: 100%;
+    height: auto;
     object-fit: contain;           /* crops photos to the same shape */
     border-radius: 10px;
 }
